@@ -1,0 +1,1 @@
+javascript:(function(){var speed = prompt("Speed?%22);if%20(speed!==null){document.getElementsByClassName(%27html5-main-video%27)[0].playbackRate%20=%20speed;}})();
